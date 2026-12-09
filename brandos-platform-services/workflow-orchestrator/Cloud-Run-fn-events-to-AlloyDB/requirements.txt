@@ -1,0 +1,4 @@
+functions-framework[cloudevents]>=3.8,<4
+google-cloud-alloydb-connector[pg8000]>=1.9,<2
+google-auth>=2.30,<3
+requests>=2.32,<3

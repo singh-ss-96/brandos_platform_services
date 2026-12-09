@@ -1,0 +1,15 @@
+/event-manager/ @engine_smambakk @engine_ssing434 @engine_sresures
+
+/workflow-observer/ @engine_smambakk @engine_ssing434 @engine_sresures
+
+/history-writer/ @engine_smambakk @engine_ssing434 @engine_sresures
+
+/lineage-processor/ @engine_smambakk @engine_ssing434 @engine_sresures
+
+/schema-registry/ @engine_smambakk @engine_ssing434 @engine_sresures
+
+/conformance-engine/ @engine_smambakk @engine_ssing434 @engine_sresuresm
+
+/reconciliation/ @engine_smambakk @engine_ssing434 @engine_sresures
+
+/common/ @engine_smambakk @engine_ssing434 @engine_sresures
